@@ -7,7 +7,7 @@ import streamlit as st
 st.sidebar.markdown("# **Universidad de Sonora**")
 st.sidebar.markdown("## Ciencias de la Computación")
 st.sidebar.markdown(
-    "### Proyecto final para la materia de **Procesamiento de Lenguage Natural**"
+    "### Proyecto final para la materia de **Procesamiento de Lenguaje Natural**"
 )
 st.sidebar.markdown("---")
 st.sidebar.markdown("### Equipo:")
@@ -57,7 +57,7 @@ init = raw_data["date"].min().date()
 end = raw_data["date"].max().date()
 
 interval = st.slider(
-    "Selecciona el intervalo de tiempo que quieres vfisualizar",
+    "Selecciona el intervalo de tiempo que quieres visualizar",
     min_value=init,
     max_value=end,
     value=(init, end),
