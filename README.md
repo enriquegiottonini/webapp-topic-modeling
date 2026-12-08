@@ -1,5 +1,6 @@
 # webapp-topic-modeling
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://enriquegiottonini-webapp-topic-modeling-home-m76hgh.streamlit.app/)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 
 Modelado de los temas de las mañaneras utilizando alocación de Dirichlet latente (LDA).
@@ -12,7 +13,10 @@ parte de cada semana ocupó cada tema.
 > conferences changed week by week, from December 2018 to March 2023. The weekly topic shares come from an
 > LDA model trained on the conference transcripts.
 
-![Banner de la app](resources/images/banner.jpeg)
+**Pruébala en línea:** <https://enriquegiottonini-webapp-topic-modeling-home-m76hgh.streamlit.app/>
+(si la app estuvo inactiva, Streamlit tarda unos segundos en despertarla).
+
+[![Captura de la app: relevancia semanal del tema Vacunación, 2018–2023](resources/images/app-screenshot.jpg)](https://enriquegiottonini-webapp-topic-modeling-home-m76hgh.streamlit.app/)
 
 **Temas:** 14, entre ellos Vacunación, Tren Maya, Economía, La industria petrolera, Aeropuertos y vuelos y
 Ley y crimen.
@@ -33,14 +37,12 @@ pipenv install
 pipenv run streamlit run home.py
 ```
 
-Demo en Streamlit Community Cloud: <https://enriquegiottonini-webapp-topic-modeling-home-m76hgh.streamlit.app/>
-
 ## Estructura
 
 ```
 home.py                 <- la app
 resources/data/         <- distribución de temas por semana (data.csv) y palabras más representativas
-resources/images/       <- banner
+resources/images/       <- banner y captura de la app
 utils/data_creator.py   <- genera datos de prueba con el mismo formato que data.csv
 ```
 
